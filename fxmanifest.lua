@@ -1,6 +1,6 @@
 fx_version 'bodacious'
 
-version '0.17.2-mri'
+version '0.18.1-mri'
 
 game "gta5"
 
